@@ -98,12 +98,13 @@
 <div align="center">
 
   <img
-    src="https://streak-stats.demolab.com?user=RamanKumar-Dev&theme=tokyonight&hide_border=true&border_radius=10&date_format=M%20j%5B%2C%20Y%5D&timezone=Asia%2FKolkata"
+    src="https://streak-stats.demolab.com/?user=RamanKumar-Dev&theme=tokyonight&hide_border=true&border_radius=10&timezone=Asia%2FKolkata"
     alt="Raman Kumar GitHub Streak"
     width="70%"
   />
 
 </div>
+
 
 
 
@@ -118,11 +119,19 @@
 
 ---
 
-### 🏆 Achievements
+
+## 🏆 Achievements
 
 <div align="center">
-  <img src="https://gh-trophy.cdnsoft.net/?username=RamanKumar-Dev&theme=radical&no-frame=true&no-bg=false&margin-w=4&row=1" />
+
+  <img
+    src="https://gitshine.com/trophy?username=RamanKumar-Dev&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1"
+    alt="GitHub Achievements"
+    width="95%"
+  />
+
 </div>
+
 
 ---
 
