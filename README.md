@@ -90,9 +90,22 @@
    <img height="180em" src="https://github-readmeapp.vercel.app/api?username=RamanKumar-Dev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=RamanKumar-Dev&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
+
+
+<!-- GitHub Streak Stats -->
+## 🔥 GitHub Contribution Streak
+
+<div align="center">
+
+  <img
+    src="https://streak-stats.demolab.com?user=RamanKumar-Dev&theme=tokyonight&hide_border=true&border_radius=10&date_format=M%20j%5B%2C%20Y%5D&timezone=Asia%2FKolkata"
+    alt="Raman Kumar GitHub Streak"
+    width="70%"
+  />
+
+</div>
+
+
 
 
 <p align="center">
