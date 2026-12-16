@@ -86,9 +86,9 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=RamanKumar-Dev&theme=react&utcOffset=8" alt="Productive Time" />
 </p>
 
-<p align="center">
+<!-- <p align="center">
    <img height="180em" src="https://github-readmeapp.vercel.app/api?username=RamanKumar-Dev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
-</p>
+</p> -->
 
 
 
