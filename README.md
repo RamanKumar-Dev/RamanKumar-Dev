@@ -10,7 +10,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/From Bihar-blue?style=flat-square" />
   <img src="https://img.shields.io/badge/College-IIIT_Dharwad-purple?style=flat-square" />
-  <!-- <img src="https://komarev.com/ghpvc/?username=RamanKumar-Dev&label=Profile+Views&color=0e75b6&style=flat" alt="views" /> -->
+  <img src="https://komarev.com/ghpvc/?username=RamanKumar-Dev&label=Profile+Views&color=0e75b6&style=flat" alt="views" />
 </p>
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
 </div>
